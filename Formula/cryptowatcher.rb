@@ -5,6 +5,8 @@ class Cryptowatcher < Formula
   sha256 "1cea357562d23157f59804182e13b6a8024b195dfb5286184515dc68ed63d558"
   license "MIT"
 
+  deprecate! date: "2026-10-03", because: "moved to the pawiromitchel/cryptowatcher tap (brew tap pawiromitchel/cryptowatcher https://github.com/pawiromitchel/cryptowatcher)"
+
   depends_on "go" => :build
 
   def install

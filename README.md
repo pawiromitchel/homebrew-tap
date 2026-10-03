@@ -1,32 +1,14 @@
-# Homebrew Tap
+# Homebrew Tap (deprecated)
 
-Official Homebrew Tap for [CryptoWatcher](https://github.com/pawiromitchel/cryptowatcher).
+**This tap has moved.** CryptoWatcher is now its own tap, with prebuilt binaries that update automatically on every release. This tap is frozen at v1.1.0.
 
----
-
-## Installation
-
-Install CryptoWatcher directly with one command:
+Switch with:
 
 ```bash
-brew install pawiromitchel/tap/cryptowatcher
-```
-
-Or tap this repository first:
-
-```bash
-brew tap pawiromitchel/tap
+brew uninstall cryptowatcher
+brew untap pawiromitchel/tap
+brew tap pawiromitchel/cryptowatcher https://github.com/pawiromitchel/cryptowatcher
 brew install cryptowatcher
 ```
 
----
-
-## Usage
-
-Once installed, simply run:
-
-```bash
-cryptowatcher
-```
-
-For complete documentation, keybindings, and configuration, visit the [CryptoWatcher GitHub repository](https://github.com/pawiromitchel/cryptowatcher).
+See the [CryptoWatcher repository](https://github.com/pawiromitchel/cryptowatcher#via-homebrew-macos--linux) for details.
